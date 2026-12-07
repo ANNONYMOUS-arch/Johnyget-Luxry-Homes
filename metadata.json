@@ -1,0 +1,8 @@
+{
+  "name": "Johnget Luxury Homes",
+  "description": "Real estate agency in Ekpoma, Edo State, Nigeria providing land and property sales, property management, real estate appraisals, development, and investment services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
